@@ -91,6 +91,6 @@ Explore it with `duckdb data/trucking.duckdb` or `pd.read_parquet("data/clean/ca
 ## Roadmap
 
 - [x] Phase 1: Data pipeline and clean tables
-- [ ] Phase 2: Exploratory analysis (crash rates by fleet size, violation patterns, hazmat vs. general freight, FAF5 freight lanes)
+- [ ] Phase 2: Exploratory analysis: `notebooks/01_exploratory_analysis.ipynb` (exposure-adjusted crash rates, inspection failures, OOS vs. crashes, states and segments). Charts are saved to `figures/`
 - [ ] Phase 3: Predicting crash risk from inspection history
 - [ ] Phase 4: Interactive dashboard
